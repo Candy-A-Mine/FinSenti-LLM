@@ -1,0 +1,34 @@
+# 数据文件（太大不适合 git）
+dataset/
+logs/
+
+# 输出结果（保留图表）
+output/reports/
+output/tables/
+output/figures/*.pdf
+
+# 论文（含个人信息）
+thesis/
+
+# 项目配置
+.claude/
+CLAUDE.md
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
